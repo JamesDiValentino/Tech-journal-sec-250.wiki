@@ -1,0 +1,2 @@
+# SEC-250 Wiki
+This is a test page for my SEC-250 class, here you will find my notes from lectures, labs, online resources, and other Champlain college materials. There also may be complete deliverables from labs and assignments. however, I do not recommend copying my answers as that would be considered plagiarism. This can be a resource you may use to help on your assignments but not complete them.
